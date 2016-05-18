@@ -10,3 +10,4 @@ Depending on your Linux distro, the package names are different. Run the followi
 
 ### Slackware (partial list of slackbuilds)
 perl perl-xml-libxml perl-xml-libxslt mercurial help2man git python ncurses zlib mesa gcc-g++  qt5 cmake  libsdl-image1.2 libsdl-ttf2.0
+
