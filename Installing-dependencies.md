@@ -7,7 +7,7 @@ run one of the following commands:
 `$ sudo dnf install perl perl-XML-LibXML perl-XML-LibXSLT mercurial help2man git java-1.8.0-openjdk python tkinter ncurses-devel zlib-devel mesa-libGL-devel gcc-c++ qt5-qttools cmake dos2unix`
 
 ### Ubuntu/Debian
-`$ sudo apt-get install libxml-libxml-perl libxml-xslt-perl libxml-filter-xslt-perl mercurial help2man git openjdk-7-jre python python-tk libncurses5-dev mesa-common-dev gcc-multilib g++-multilib zlib1g-dev:i386 qt4-qmake libqt4-dev-bin qt4-dev-tools cmake dos2unix`
+`$ sudo apt-get install libxml-libxml-perl libxml-xslt-perl libxml-filter-xslt-perl mercurial help2man git openjdk-8-jre python python-tk libncurses5-dev zlib1g-dev mesa-common-dev gcc-multilib g++-multilib qt5-qmake cmake dos2unix tcl autoconf gperf bison flex libtool libsdl-image1.2 libsdl-ttf2.0-0`
 
 ### Slackware (partial list of slackbuilds)
 perl perl-xml-libxml perl-xml-libxslt mercurial help2man git python ncurses zlib mesa gcc-g++  qt5 cmake
