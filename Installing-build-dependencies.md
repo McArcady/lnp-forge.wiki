@@ -10,7 +10,7 @@ run one of the following commands:
 `$ sudo dnf install perl perl-XML-LibXML perl-XML-LibXSLT mercurial help2man git java-1.8.0-openjdk python3-tkinter ninja-build ncurses-devel zlib-devel mesa-libGL-devel gcc-c++ qt5-qttools cmake dos2unix texinfo`
 
 ### Arch
-`$ sudo pacman -Syu base-devel cmake dos2unix git help2man jdk8-openjdk lib32-zlib libxml libxslt mercurial mesa ninja perl perl-xml-libxml perl-xml-libxslt python qt5-base qt5-tools sdl_image sdl_ttf tcl tk`
+`$ sudo pacman -Syu base-devel cmake dos2unix extra/qt5-declarative git gperf help2man jdk8-openjdk libxml2 libxslt mercurial mesa ninja perl perl-xml-libxml perl-xml-libxslt python qt5-base qt5-tools rsync sdl_image sdl_ttf tcl tk wget`
 
 Note: After installing dependencies, be sure to set your default JDK to Java 8 before you run .configure!  
 `$ sudo archlinux-java set java-8-openjdk`
