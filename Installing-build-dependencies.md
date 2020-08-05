@@ -19,4 +19,4 @@ Note: After installing dependencies, be sure to set your default JDK to Java 8 b
 `perl perl-xml-libxml perl-xml-libxslt mercurial help2man git python ncurses zlib mesa gcc-g++  qt5 cmake`
 
 ### Gentoo
-TBC
+TBD
