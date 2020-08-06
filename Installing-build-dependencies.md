@@ -4,7 +4,7 @@ To download, build and run the complete LazyNewbPack, an extra set of tools and 
 run one of the following commands:
 
 ### Ubuntu/Debian
-`$ sudo apt-get install libxml-libxml-perl libxml-xslt-perl libxml-filter-xslt-perl mercurial help2man git openjdk-8-jre python3-tk libncurses5-dev zlib1g-dev lib32z1-dev mesa-common-dev gcc-multilib g++-multilib cmake dos2unix tcl autoconf gperf bison flex gawk libtool libsdl-dev libsdl-image1.2 libsdl-ttf2.0-0 texinfo ninja-build qt5-qmake qttools5-dev-tools qt5-default libqt5svg5-dev qt5-image-formats-plugins qtbase5-dev qtdeclarative5-dev`
+`$ sudo apt-get install autoconf bison cmake dos2unix flex gawk gcc-multilib git g++-multilib gperf help2man lib32z1-dev libncurses5-dev libpng-dev libqt5svg5-dev libsdl-dev libsdl-image1.2 libsdl-ttf2.0-0 libtool libxml-filter-xslt-perl libxml-libxml-perl libxml-xslt-perl mercurial mesa-common-dev ninja-build openjdk-8-jre python3-tk qt5-default qt5-image-formats-plugins qt5-qmake qtbase5-dev qtdeclarative5-dev qttools5-dev-tools tcl texinfo zlib1g-dev`
 
 ### Fedora/SuSE/CentOS/RedHat
 `$ sudo dnf install cmake dos2unix gcc-c++ git gperf help2man java-1.8.0-openjdk mercurial mesa-libGL-devel ncurses-devel ninja-build perl perl-IO-Compress perl-XML-LibXML perl-XML-LibXSLT python3-tkinter qt5-qttools qt5-qtbase-devel qt5-qtdeclarative-devel texinfo zlib-devel`
