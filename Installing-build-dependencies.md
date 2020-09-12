@@ -1,7 +1,6 @@
 ## Dependencies
 Before using lnp-forge, first follow the main wiki installation page (<http://dwarffortresswiki.org/index.php/DF2014:Installation#Linux>) to make sure that the game itself will run on your system.  
-To download, build and run the complete LazyNewbPack, an extra set of tools and dependencies is required:  
-run one of the following commands:
+To build the complete LinuxDwarfPack, an extra set of tools and dependencies is required:  
 
 ### Ubuntu/Debian
 `$ sudo apt-get install autoconf bison cmake dos2unix flex gawk gcc-multilib git g++-multilib gperf help2man lib32z1-dev libncurses5-dev libpng-dev libqt5svg5-dev libsdl-dev libsdl-image1.2 libsdl-ttf2.0-0 libtool libxml-filter-xslt-perl libxml-libxml-perl libxml-xslt-perl mercurial mesa-common-dev ninja-build openjdk-8-jre python3-tk qt5-default qt5-image-formats-plugins qt5-qmake qtbase5-dev qtdeclarative5-dev qttools5-dev-tools tcl texinfo zlib1g-dev`
