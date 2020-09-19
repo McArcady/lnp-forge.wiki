@@ -2,7 +2,7 @@
 To add support for new utility, create a new script here:  
 `scripts/build/mytool.sh`
 
-Taking example on `script/build/announcement.sh` (installation script for Announcement Window), the main parts would be:  
+Taking example on `script/build/announcement.sh` (installation script for Announcement Window), the main functions are:  
 `do_mytool_get`: recipe for downloading the archive or getting the source code from git (hg also supported)  
 `do_mytool_extract`: recipe for extracting the archive  
 `do_mytool_build`: recipe for building and installing the tool from code, or only installing if no compilation is necessary 
@@ -20,12 +20,12 @@ To activate the new script, add 'mytool' in CT_STEPS in `steps.mk` (preferably a
 
 Add a new file:  
 `config/mytool.in` 
-(taking example on config/announcement.in)  
+(taking example on `config/announcement.in`)  
 and include the config option in:  
 `config/config.in`  
 
 ## Testing
-New files and modifications are active only after:  
+Modifications will be active after:  
 `autoconf && ./configure --prefix=$PWD && make install`  
 
 The new option will appear in:  
@@ -35,6 +35,6 @@ Finally test the new recipe with:
 `bin/lnp-forge build`
 
 ## Debugging
-`.build.log` provides a log of execution of the scripts. Use the decorators like `CT_DoExecLog` in your script so that everything gets log properly.  
-The target directory for the game and tools, and root dir for the final package, is the PyLNP source directory:
+`.build.log` provides a log of execution of the scripts. Use decorators like `CT_DoExecLog` in your script so that everything gets logged properly.  
+The target directory for the game and tools (root directory of the final package), is the PyLNP source directory:
 `.build/src/lnp-0.14a/`
