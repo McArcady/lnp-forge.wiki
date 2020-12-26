@@ -10,7 +10,7 @@ The LinuxDwarfPack will require the following to run properly:
 `$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers gnome-terminal java-1.8.0-openjre python3-tkinter qt5-qttools unionfs-fuse`
 
 ### Arch
-TBC
+`$ sudo pacman -S sdl_image sdl_ttf gnome-terminal jre8-openjdk python tk qt5-base unionfs-fuse`
 
 ### Slackware
 TBC
