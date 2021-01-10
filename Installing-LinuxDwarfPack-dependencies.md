@@ -1,10 +1,12 @@
-The LinuxDwarfPack will require the following to run properly:
+The packaged version of the LinuxDwarfPack (Debian, RPM and Arch versions available on [Github](https://github.com/McArcady/lnp-forge/actions) or [DFFD](https://dffd.bay12games.com/who.php?id=7393)) shall pull the required dependencies automatically.
+
+However the tar.bz2 or Appimage versions will require installing the dependencies manually:
 - first follow the main wiki installation page (http://dwarffortresswiki.org/index.php/DF2014:Installation#Linux) to make sure that the game itself will run on your system
 - then install the packages below, depending on your distribution
 - setup python3 as default for better results with the LNP interface (otherwise, also install package `python2-tk`)
 
 ### Ubuntu/Debian
-`$ sudo apt install libsdl-image1.2 libsdl-ttf2.0-0 gnome-terminal openjdk-8-jre python3-tk qt5-default unionfs-fuse`
+`$ sudo apt install libsdl-image1.2 libsdl-ttf2.0-0 gnome-terminal openjdk-8-jre python3-tk python3-distutils qt5-default unionfs-fuse`
 
 ### Fedora/SuSE/CentOS/RedHat
 `$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers gnome-terminal java-1.8.0-openjre python3-tkinter qt5-qttools unionfs-fuse`
