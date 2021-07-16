@@ -6,10 +6,10 @@ However the tar.bz2 or Appimage versions will require installing the dependencie
 - setup python3 as default for better results with the LNP interface (otherwise, also install package `python2-tk`)
 
 ### Ubuntu/Debian
-`$ sudo apt install libsdl-image1.2 libsdl-ttf2.0-0 libopenal1 libsndfile1 gnome-terminal openjdk-8-jre python3-tk python3-distutils python3-pil.imagetk libqt5qml5 libqt5concurrent5 libqt5gui5 unionfs-fuse libcanberra-gtk-module`
+`$ sudo apt install libsdl-image1.2 libsdl-ttf2.0-0 libopenal1 libsndfile1 gnome-terminal openjdk-11-jre python3-tk python3-distutils python3-pil.imagetk libqt5qml5 libqt5concurrent5 libqt5gui5 unionfs-fuse libcanberra-gtk-module`
 
 ### Fedora/SuSE/CentOS/RedHat
-`$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers gnome-terminal java-1.8.0-openjre python3-tkinter qt5-qttools unionfs-fuse`
+`$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers gnome-terminal java-1.8.0-openjre python3-tkinter qt5-qttools funionfs`
 
 ### Arch
 `$ sudo pacman -S sdl_image sdl_ttf gnome-terminal jre8-openjdk python tk qt5-base unionfs-fuse`
