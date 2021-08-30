@@ -9,7 +9,7 @@ However the tar.bz2 or Appimage versions will require installing the dependencie
 `$ sudo apt install libsdl-image1.2 libsdl-ttf2.0-0 libopenal1 libsndfile1 gnome-terminal openjdk-11-jre python3-tk python3-distutils python3-pil.imagetk libqt5qml5 libqt5concurrent5 libqt5gui5 unionfs-fuse libcanberra-gtk-module`
 
 ### Fedora/SuSE/CentOS/RedHat
-`$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers gnome-terminal java-11-openjdk python3-tkinter qt5-qttools funionfs`
+`$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers mesa-libGLU gnome-terminal java-11-openjdk python3-tkinter qt5-qttools fuse-overlayfs`
 
 ### Arch
 `$ sudo pacman -S sdl_image sdl_ttf gnome-terminal jre11-openjdk python tk qt5-base unionfs-fuse`
