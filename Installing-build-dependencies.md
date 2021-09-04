@@ -3,7 +3,7 @@ Before using lnp-forge, first follow the main wiki installation page (<http://dw
 To build the complete LinuxDwarfPack, an extra set of tools and dependencies is required:  
 
 ### Ubuntu/Debian
-`$ sudo apt-get install autoconf bison cmake dos2unix flex gawk gcc-multilib git g++-multilib gperf help2man lib32z1-dev libncurses5-dev libpng-dev libqt5svg5-dev libsdl-dev libsdl-image1.2 libsdl-ttf2.0-0 libtool libxml-filter-xslt-perl libxml-libxml-perl libxml-xslt-perl mercurial mesa-common-dev ninja-build openjdk-8-jre python3-tk qt5-default qt5-image-formats-plugins qt5-qmake qtbase5-dev qtdeclarative5-dev qttools5-dev-tools tcl texinfo zlib1g-dev`
+`$ sudo apt-get install libxml-libxml-perl libxml-xslt-perl libxml-filter-xslt-perl mercurial help2man git openjdk-8-jre libncurses5-dev zlib1g-dev lib32z1-dev mesa-common-dev gcc-multilib g++-multilib cmake dos2unix tcl autoconf gperf bison flex gawk libtool libsdl-dev libsdl-image1.2 libsdl-ttf2.0-0 texinfo ninja-build qt5-qmake qttools5-dev-tools qt5-default libqt5svg5-dev qt5-image-formats-plugins qtbase5-dev qtdeclarative5-dev python3-tk libasound2-dev libgtk-3-dev libwebkit2gtk-4.0-dev cargo`
 
 To generate the Debian, RPM ou Arch package, the following is also required:  
 `$ sudo apt-get install ruby ruby-dev rubygems build-essential`  
