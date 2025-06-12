@@ -12,7 +12,7 @@ However the tar.bz2 or Appimage versions will require installing the dependencie
 `$ sudo dnf install SDL SDL_image SDL_ttf openal-soft alsa-lib alsa-plugins-pulseaudio mesa-dri-drivers mesa-libGLU gnome-terminal java-11-openjdk python3-tkinter qt5-qttools fuse-overlayfs`
 
 ### Arch
-`$ sudo pacman -S sdl_image sdl_ttf gnome-terminal jre11-openjdk python tk qt5-base unionfs-fuse webkit2gtk`
+`$ sudo pacman -S sdl_image sdl_ttf gnome-terminal jre11-openjdk python tk qt5-base fuse-overlayfs webkit2gtk`
 
 ### Slackware
 TBC
