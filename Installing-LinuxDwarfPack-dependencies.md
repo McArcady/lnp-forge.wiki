@@ -14,5 +14,10 @@ However the tar.bz2 or Appimage versions will require installing the dependencie
 ### Arch
 `$ sudo pacman -S sdl_image sdl_ttf gnome-terminal jre11-openjdk python tk qt5-base fuse-overlayfs webkit2gtk`
 
+GTK2 is a required dependancy to get df running.
+Unfortunately it is no longer available in the arch repos so must be obtained from the AUR. There is a gtk2-compat package but it lacks the required library file.
+
+`# pamac build gtk2`
+
 ### Slackware
 TBC
